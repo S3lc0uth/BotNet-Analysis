@@ -1,0 +1,25 @@
+{
+  "model_id": "RandomForest_all_20251028_163613",
+  "algorithm": "RandomForest",
+  "feature_selection": "all",
+  "hyperparameters": {
+    "max_depth": 10,
+    "num_trees": 100
+  },
+  "metrics": {
+    "accuracy": 0.7886740331491713,
+    "f1_score": 0.6954947844450606,
+    "precision": 0.6220067305637801,
+    "recall": 0.7886740331491713,
+    "confusion_matrix": {
+      "tp": 0,
+      "tn": 2284,
+      "fp": 0,
+      "fn": 612
+    }
+  },
+  "training_time_seconds": 17.185689,
+  "train_count": 7104,
+  "test_count": 2896,
+  "timestamp": "2025-10-28T16:36:13.407799+00:00"
+}
